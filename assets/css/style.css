@@ -1,0 +1,364 @@
+:root {
+  --brand-red: #c1121f;
+  --brand-red-dark: #8b0f18;
+  --brand-black: #141414;
+  --brand-gray: #5f6368;
+  --brand-light: #f8f9fa;
+  --brand-border: #e7e7e7;
+  --brand-white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--brand-black);
+  background: #fff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.section-pad {
+  padding: 5rem 0;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.section-kicker {
+  color: var(--brand-red);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.btn-brand {
+  background: var(--brand-red);
+  border-color: var(--brand-red);
+  color: #fff;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background: var(--brand-red-dark);
+  border-color: var(--brand-red-dark);
+  color: #fff;
+}
+
+.btn-outline-brand {
+  border-color: var(--brand-red);
+  color: var(--brand-red);
+}
+
+.btn-outline-brand:hover,
+.btn-outline-brand:focus {
+  background: var(--brand-red);
+  border-color: var(--brand-red);
+  color: #fff;
+}
+
+.navbar-brand {
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.nav-link {
+  font-weight: 600;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: var(--brand-red) !important;
+}
+
+.hero {
+  position: relative;
+  background:
+    linear-gradient(rgba(20, 20, 20, 0.64), rgba(20, 20, 20, 0.72)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  color: #fff;
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  gap: .6rem;
+  align-items: center;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  padding: .55rem .9rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 1.25rem;
+}
+
+.page-banner {
+  background: linear-gradient(120deg, #111 0%, #2d0f12 55%, #4d1118 100%);
+  color: #fff;
+  padding: 7rem 0 4rem;
+}
+
+.feature-card,
+.plan-card,
+.info-card,
+.dashboard-card,
+.list-card,
+.auth-card,
+.portal-card {
+  border: 1px solid var(--brand-border);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.6rem 1.4rem rgba(15, 23, 42, 0.05);
+}
+
+.feature-card img,
+.coach-image,
+.about-main-image,
+.class-image {
+  border-radius: .9rem;
+  object-fit: cover;
+}
+
+.feature-card {
+  height: 100%;
+}
+
+.feature-card .card-body,
+.plan-card,
+.info-card,
+.dashboard-card,
+.auth-card,
+.portal-card {
+  padding: 1.4rem;
+}
+
+.metric-card {
+  border-radius: 1rem;
+  border: 1px solid var(--brand-border);
+  padding: 1.25rem;
+  background: #fff;
+}
+
+.metric-card .metric-label {
+  color: var(--brand-gray);
+  font-size: .95rem;
+}
+
+.metric-card .metric-value {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.bg-soft-red {
+  background: rgba(193,18,31,0.07);
+}
+
+.plan-card {
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  height: 100%;
+}
+
+.plan-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(15, 23, 42, 0.08);
+}
+
+.plan-card.featured {
+  border: 2px solid var(--brand-red);
+  position: relative;
+}
+
+.plan-tag {
+  display: inline-block;
+  background: var(--brand-red);
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 700;
+  padding: .32rem .68rem;
+  border-radius: 999px;
+  margin-bottom: .8rem;
+}
+
+.price {
+  font-size: 2.4rem;
+  font-weight: 900;
+}
+
+.price small {
+  color: var(--brand-gray);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.table thead th {
+  background: #f4f4f4;
+}
+
+.table tbody tr:hover {
+  background: rgba(193,18,31,0.03);
+}
+
+.auth-wrap {
+  min-height: calc(100vh - 180px);
+  display: flex;
+  align-items: center;
+}
+
+.auth-card {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: rgba(193,18,31,0.5);
+  box-shadow: 0 0 0 .2rem rgba(193,18,31,0.1);
+}
+
+.sidebar {
+  background: #161616;
+  color: rgba(255,255,255,.88);
+  min-height: calc(100vh - 80px);
+}
+
+.sidebar .nav-link {
+  color: rgba(255,255,255,.76) !important;
+  border-radius: .75rem;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  background: rgba(255,255,255,.08);
+  color: #fff !important;
+}
+
+.profile-pill {
+  border: 1px solid var(--brand-border);
+  padding: .4rem .8rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.footer {
+  background: #101010;
+  color: rgba(255,255,255,.8);
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.small-muted {
+  color: var(--brand-gray);
+}
+
+.badge-plan {
+  background: rgba(193,18,31,0.1);
+  color: var(--brand-red);
+  font-weight: 700;
+}
+
+.booking-item,
+.request-item,
+.staff-session {
+  border: 1px solid var(--brand-border);
+  border-radius: 1rem;
+  padding: 1rem;
+  background: #fff;
+}
+
+.about-main-image {
+  min-height: 420px;
+  width: 100%;
+}
+
+.class-image {
+  width: 72px;
+  height: 72px;
+}
+
+.coach-image {
+  width: 100%;
+  height: 260px;
+}
+
+.facility-image {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: .9rem;
+}
+
+.portal-accent {
+  background: #0f0f0f;
+  color: #fff;
+}
+
+.portal-accent .sidebar {
+  background: #121212;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  border-radius: 999px;
+  padding: .25rem .7rem;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.status-active,
+.status-booked,
+.status-present,
+.status-accepted {
+  background: #e7f8ee;
+  color: #157347;
+}
+
+.status-pending {
+  background: #fff4e5;
+  color: #b36b00;
+}
+
+.status-cancelled,
+.status-declined,
+.status-absent {
+  background: #fdeaea;
+  color: #b42318;
+}
+
+.toast-container {
+  z-index: 1080;
+}
+
+@media (max-width: 991.98px) {
+  .hero {
+    min-height: 72vh;
+  }
+
+  .sidebar {
+    min-height: auto;
+  }
+}

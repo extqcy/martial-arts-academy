@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Martial Arts Academy</title>
+  <meta name="description" content="Expert martial arts training in Jiu-jitsu, Karate, Judo and Muay Thai.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="toast-container position-fixed top-0 end-0 p-3" id="toastContainer"></div>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top">
+    <div class="container py-2">
+      <a class="navbar-brand fs-3" href="index.html">Martial Arts Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="classes.html">Classes</a></li>
+          <li class="nav-item"><a class="nav-link" href="membership.html">Membership</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item d-none" data-auth-only><a class="nav-link" href="dashboard.html">My Account</a></li>
+          <li class="nav-item d-none" data-staff-link><a class="nav-link" href="staff-portal.html">Staff</a></li>
+          <li class="nav-item mt-2 mt-lg-0 ms-lg-2"><a class="btn btn-outline-dark rounded-pill px-4" data-auth-cta href="login.html">Join Now</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container pt-5">
+      <div class="row align-items-center g-4 pt-5">
+        <div class="col-lg-7">
+          <div class="hero-badge mb-3"><i class="bi bi-shield-check"></i> Train with qualified instructors</div>
+          <h1 class="display-3 fw-bold mb-3">Discipline, strength and confidence in one gym.</h1>
+          <p class="lead text-white-50 mb-4">Join expert-led classes in Jiu-jitsu, Karate, Judo and Muay Thai. Build technique, fitness and self-belief in a clean, modern training space.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-brand btn-lg px-4" href="membership.html">Start Free Trial</a>
+            <a class="btn btn-outline-light btn-lg px-4" href="classes.html#timetable">View Timetable</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-card p-4 p-lg-5">
+            <div class="row g-3 text-center">
+              <div class="col-6">
+                <div class="metric-card bg-transparent border-light text-white h-100">
+                  <div class="metric-label text-white-50">Active members</div>
+                  <div class="metric-value">350+</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="metric-card bg-transparent border-light text-white h-100">
+                  <div class="metric-label text-white-50">Weekly classes</div>
+                  <div class="metric-value">40+</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="metric-card bg-transparent border-light text-white h-100 text-start">
+                  <div class="metric-label text-white-50">Why people join</div>
+                  <p class="mb-0 mt-2">Structured sessions, friendly coaching, proper facilities and simple membership management.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-4 gap-3">
+        <div>
+          <div class="section-kicker">Facilities</div>
+          <h2 class="section-title mb-2">Train in a space built for progress.</h2>
+          <p class="small-muted mb-0">Everything you need for classes, recovery and strength work.</p>
+        </div>
+        <a href="membership.html" class="btn btn-outline-brand rounded-pill px-4">See membership plans</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card card border-0">
+            <img class="facility-image" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Matted dojo area">
+            <div class="card-body">
+              <h3 class="h4">Martial Arts Area</h3>
+              <p class="small-muted mb-0">Large matted space for striking, throws, groundwork and technical drills.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card card border-0">
+            <img class="facility-image" src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=900&q=80" alt="Gym equipment">
+            <div class="card-body">
+              <h3 class="h4">Fitness Room</h3>
+              <p class="small-muted mb-0">Strength and conditioning equipment to support athletic performance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card card border-0">
+            <img class="facility-image" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=80" alt="Recovery suite and sauna">
+            <div class="card-body">
+              <h3 class="h4">Recovery Suite</h3>
+              <p class="small-muted mb-0">Sauna, steam room, showers and changing areas for post-session recovery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad bg-light">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="section-kicker">Why us</div>
+          <h2 class="section-title mb-3">Built for beginners, serious athletes and everyone in between.</h2>
+          <p class="small-muted">Our programmes mix technical coaching, structured classes and practical progression. You can train for fitness, confidence, competition or self-defence.</p>
+          <div class="row g-3 mt-1">
+            <div class="col-sm-6">
+              <div class="info-card h-100">
+                <i class="bi bi-award fs-2 text-danger"></i>
+                <h3 class="h5 mt-3">Qualified coaches</h3>
+                <p class="small-muted mb-0">Black belts and accredited trainers across multiple disciplines.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="info-card h-100">
+                <i class="bi bi-calendar-week fs-2 text-danger"></i>
+                <h3 class="h5 mt-3">Flexible timetable</h3>
+                <p class="small-muted mb-0">Morning, evening and junior sessions throughout the week.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img class="rounded-4 shadow-sm" src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=1200&q=80" alt="Martial arts training in action">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <h2 class="section-title mb-3">Ready to train?</h2>
+          <p class="small-muted mb-0">Choose a plan, book a class and manage everything from your online account.</p>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <a class="btn btn-brand btn-lg rounded-pill px-4 me-2" href="membership.html">Choose Membership</a>
+          <a class="btn btn-outline-brand btn-lg rounded-pill px-4" href="login.html">Create Account</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h3 class="h4 text-white">Martial Arts Academy</h3>
+          <p class="mb-2">123 Dojo Street, Combat City</p>
+          <p class="mb-0">Phone: +44 123 456 789</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 text-white">Quick Links</h4>
+          <ul class="list-unstyled d-grid gap-2 mb-0">
+            <li><a href="classes.html">Classes</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="about.html">Instructors</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 text-white">Account</h4>
+          <ul class="list-unstyled d-grid gap-2 mb-0">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="staff-portal.html">Staff Portal</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h4 class="h6 text-white">Built for your project</h4>
+          <p class="mb-0">Responsive Bootstrap front end with Supabase auth, bookings, memberships and staff actions.</p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <p class="mb-0 small">© 2026 Martial Arts Academy</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

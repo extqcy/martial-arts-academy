@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Martial Arts Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="toast-container position-fixed top-0 end-0 p-3" id="toastContainer"></div>
+  <nav class="navbar bg-white border-bottom sticky-top">
+    <div class="container-fluid px-4 py-2">
+      <a class="navbar-brand fs-3" href="index.html">Martial Arts Academy</a>
+      <div class="d-flex align-items-center gap-3">
+        <span class="profile-pill" data-dashboard-name>Member</span>
+        <button class="btn btn-outline-danger" data-logout>Sign Out</button>
+      </div>
+    </div>
+  </nav>
+  <main class="container-fluid">
+    <div class="row">
+      <aside class="col-lg-3 col-xl-2 sidebar p-4">
+        <div class="small text-uppercase text-white-50 fw-bold mb-3">Menu</div>
+        <nav class="nav flex-column gap-2">
+          <a class="nav-link active" href="dashboard.html">Overview</a>
+          <a class="nav-link" href="classes.html">Book Classes</a>
+          <a class="nav-link" href="membership.html">Membership</a>
+          <a class="nav-link" href="about.html">About Coaches</a>
+        </nav>
+      </aside>
+      <section class="col-lg-9 col-xl-10 p-4 p-lg-5">
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-3 mb-4">
+          <div>
+            <h1 class="h2 fw-bold mb-1">Dashboard overview</h1>
+            <p class="small-muted mb-0" data-member-email></p>
+          </div>
+          <a class="btn btn-brand rounded-pill px-4" href="classes.html">Book a class</a>
+        </div>
+
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <div class="dashboard-card h-100">
+              <div class="metric-label">Membership status</div>
+              <div class="metric-value mt-2" data-membership-status>Loading</div>
+              <div class="mt-2 small-muted" data-membership-plan></div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="dashboard-card h-100">
+              <div class="metric-label">Next class</div>
+              <div class="metric-value mt-2 fs-3" data-next-class>No class</div>
+              <div class="mt-2 small-muted" data-next-slot></div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="dashboard-card h-100">
+              <div class="metric-label">Booked sessions</div>
+              <div class="metric-value mt-2" data-booking-count>0</div>
+              <div class="mt-2 small-muted">Current account total</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="list-card p-4">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="h4 mb-0">Upcoming bookings</h2>
+            <a class="btn btn-sm btn-outline-brand" href="classes.html">Add more</a>
+          </div>
+          <div id="bookingList" class="d-grid gap-3"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+  <script type="module" src="assets/js/dashboard.js"></script>
+</body>
+</html>
